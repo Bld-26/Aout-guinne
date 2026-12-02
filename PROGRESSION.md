@@ -18,5 +18,5 @@ Contributeur: Alexandre
 ---
 ## Detail du contenu ajouté
 
-
+1. Alexandre a créer le fichier PROGRESSION.md dans github
 
