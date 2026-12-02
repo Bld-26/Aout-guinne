@@ -27,3 +27,7 @@ Contributeur: Alexandre
 4. Il a ajouter le  header avec un titre en h1 dans la page acces.html
 
 5. Dans acces.html, il a fait un ajout du main avec du texte qui est en h3,p,h2 et une image du trajet de geneve a conaKry
+
+6. dans acces.html il a ajouter du texte sur les moyens de transport et une liste et de trois image sur un avion et l'areoport de conacry et l'areoport de genève et tout sa avec du ul,li,img,h3,h4
+---
+
