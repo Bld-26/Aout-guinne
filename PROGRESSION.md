@@ -43,3 +43,5 @@ Contributeur: Alexandre
 
 12. Dans acces.html, il a modifier le titre de la page en voyage en guinnee
 ---
+
+13. Il a créer la page hebergement.html
