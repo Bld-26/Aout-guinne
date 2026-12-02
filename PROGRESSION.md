@@ -20,3 +20,4 @@ Contributeur: Alexandre
 
 1. Alexandre a créer le fichier PROGRESSION.md dans github
 
+2. Il a suprimer PROGRESSION.md de github
