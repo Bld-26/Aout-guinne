@@ -38,3 +38,5 @@ Contributeur: Alexandre
 9. Dans acces.html il a  ajouter du texte et d'une liste sur le trajet en bus pour une destination avec du h4,li,ul
 
 10. Dans acces.html ,il a ajouter une section avec un bouton pour le retour à la page d'acceil
+
+11. Dans acces.html, il a ajouter un lien pour rélier la page au css.
