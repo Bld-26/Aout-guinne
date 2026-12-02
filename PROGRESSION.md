@@ -45,3 +45,5 @@ Contributeur: Alexandre
 ---
 
 13. Il a créer la page hebergement.html
+
+14. Il a ajouter un header avec du texte et tout ceci en h1 et du head et du body dans la page hebergement.html
