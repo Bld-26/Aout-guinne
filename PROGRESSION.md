@@ -35,3 +35,6 @@ Contributeur: Alexandre
 
 8. Dans acces.html il a ajouter  du texte sur un trajet en train avec une liste et tout sa evc du li,ul,h4
 
+9. Dans acces.html il a  ajouter du texte et d'une liste sur le trajet en bus pour une destination avec du h4,li,ul
+
+
