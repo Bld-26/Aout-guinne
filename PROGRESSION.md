@@ -40,3 +40,6 @@ Contributeur: Alexandre
 10. Dans acces.html ,il a ajouter une section avec un bouton pour le retour à la page d'acceil
 
 11. Dans acces.html, il a ajouter un lien pour rélier la page au css.
+
+12. Dans acces.html, il a modifier le titre de la page en voyage en guinnee
+---
