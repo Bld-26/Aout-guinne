@@ -31,3 +31,6 @@ Contributeur: Alexandre
 6. dans acces.html il a ajouter du texte sur les moyens de transport et une liste et de trois image sur un avion et l'areoport de conacry et l'areoport de genève et tout sa avec du ul,li,img,h3,h4
 ---
 
+7. Dans acces.html, il a ajouter un texte avec le trajet en voiture avec une liste et tout ceci avec du li,ul,h4
+
+
