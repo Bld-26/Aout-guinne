@@ -25,3 +25,5 @@ Contributeur: Alexandre
 3. Alexandre a fait modification des role dans le fichier progression
 
 4. Il a ajouter le  header avec un titre en h1 dans la page acces.html
+
+5. Dans acces.html, il a fait un ajout du main avec du texte qui est en h3,p,h2 et une image du trajet de geneve a conaKry
